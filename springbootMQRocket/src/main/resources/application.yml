@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: springbootMQRocket
+
+rocketmq:
+  name-server: 127.0.0.1:9876
+  consumer:
+    topic: springbootTest
+  producer:
+    group: springTest
+
+server:
+  port: 9000

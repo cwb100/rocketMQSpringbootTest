@@ -1,0 +1,6 @@
+# springboot集成RocketMQ
+
+- 对RocketMQ的几种消息机制分别写了consumer与producer
+- 对ExtRocketMQTemplate同样做了测试
+
+其中包括docker的compose.yml用于在docker中部署，-vb文件为broker的config文件

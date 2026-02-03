@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/acl/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/acl/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/auth/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/auth/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/broker/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/broker/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/client/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/client/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/container/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/container/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/controller/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/controller/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/distribution/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/distribution/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/example/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/example/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/filter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/filter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/namesrv/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/namesrv/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/openmessaging/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/openmessaging/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/proxy/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/proxy/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/remoting/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/remoting/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/srvutil/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/srvutil/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/store/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/store/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/test/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/test/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/tieredstore/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/tieredstore/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/tools/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/rocketmq-all-5.3.1-source-release/tools/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
